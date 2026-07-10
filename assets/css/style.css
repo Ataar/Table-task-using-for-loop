@@ -1,0 +1,18 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+nav a{
+    text-decoration:none;
+    color:#2563eb;
+    margin-right:20px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:orange;
+}
